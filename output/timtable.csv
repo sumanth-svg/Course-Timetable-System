@@ -1,0 +1,9 @@
+courseId	courseName	facultyId	durationSlots	enrolledGroup	expectedStudents
+CSE101	Introduction to Programming	F001	2	G1	60
+CSE102	Data Structures	F002	2	G1	60
+CSE103	Computer Networks	F003	1	G2	40
+MTH101	Calculus	F004	1	G1	60
+PHY101	Physics	F005	2	G2	40
+ENG101	English 	F006	1	G1	60
+CSE104	Operating Systems	F002	2	G1	60
+CSE105	Database Systems	F003	2	G2	50
